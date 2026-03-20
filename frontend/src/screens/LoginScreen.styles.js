@@ -72,4 +72,14 @@ export const styles = StyleSheet.create({
   buttonContent: {
     paddingVertical: 8, 
   },
+  
+textButton: {
+  alignSelf: 'flex-end',
+  marginBottom: 8,
+},
+
+textButtonLabel: {
+  color: '#3B82F6',
+}
+
 });
